@@ -115,4 +115,4 @@ http://localhost:8080
 
 ## 👨‍💻 Autor
 
-Desenvolvido por Walisson Santiago
+Desenvolvido por Walisson Santiago. walissonrp@proton.me
